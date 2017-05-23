@@ -1,6 +1,7 @@
 Welcome to the GDummyPanel wiki!
 
-See https://www.youtube.com/watch?v=eu8H8R85Zik &  https://youtu.be/54pwhY98ih4 for windows examples and https://youtu.be/-dbyGP2sY6U for Linux
+See https://www.youtube.com/playlist?list=PLc0ox62iQmOLaHEo7RycpCF-D6kzNPBfN for captures of runs
+
 
 Goes with https://github.com/flypie/flypie-pi-qemu
 
